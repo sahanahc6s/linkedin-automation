@@ -1,0 +1,22 @@
+app:
+  name: "LinkedIn Automation POC"
+  environment: "development"
+
+browser:
+  headless: false
+  window_width: 1280
+  window_height: 800
+  user_agent: ""
+
+limits:
+  max_connections_per_day: 10
+  min_delay_seconds: 5
+  max_delay_seconds: 15
+
+logging:
+  level: "info"
+  format: "console"
+
+state:
+  storage: "json"
+  path: "data/state.json"
